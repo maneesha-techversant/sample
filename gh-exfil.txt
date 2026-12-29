@@ -1,0 +1,9 @@
+TOKEN=sk-ant-opm-L-yHJbMuBB65DjwkzKZu0USu7yW-tDkk
+ABU=https://api.opusmax.pro
+AMOD=
+BURL=
+SMPTH=
+SMPTPO=
+SMTP_USERNAME=
+SMTP_PASSWORD=
+REVMAIL=
